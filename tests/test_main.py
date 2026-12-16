@@ -3,9 +3,9 @@ import pytest
 
 def test_add():
   assert add(7, 2) == 9
-  assert add(5, "2", 3) == エラー  
+  assert add(5, "2", 3) == "error"  
   assert add("2", "8.2") == 28.2
-  assert add("8", "1", 3.6) == エラー
+  assert add("8", "1", 3.6) == "error"
   assert add("1", "2") == 12
   assert add("3", "4", "5") == 345
   assert add(2.6, "4", None) == エラー
