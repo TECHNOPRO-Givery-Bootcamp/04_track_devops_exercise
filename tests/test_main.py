@@ -1,6 +1,21 @@
-from src.main import add
-import pytest
-
 def test_add():
-  assert add(2, 3) == 5
-  assert add(1.2, 3.5) == 4 
+  assert add(7, 2) == 9
+  assert add(5, "2", 3) == エラー  
+  assert add("2", "8.2") == 28.2
+  assert add("8", "1", 3.6) == エラー
+  assert add("1", "2") == 12
+  assert add("3", "4", "5") == 345
+  assert add(2.6, "4", None) == エラー
+  assert add(2.5, 3, "5.1") == エラー
+  assert add(5.4, 9.8) == 15.2
+  assert add("1.4", "2", 3) == エラー
+  assert add(2.5, 3, "x") == エラー
+  assert add(2.1, 9.3, 3.7) == 15.1
+  assert add(1, 6, 3) == 10
+  assert add(1.6, 2.1) == 3.7
+  assert add(3.1, 2) == 5
+  assert add(1.9, 4.3, "2.6") == エラー
+  assert add("1", "2", 9) == エラー
+  assert add("4", "2.4", 1) == エラー
+  assert add(None, 3, "5.1") == エラー
+  assert add("b", 4, 5) == エラー
